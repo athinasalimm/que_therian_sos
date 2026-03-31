@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Que Therian Sos??</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Test no científicamente chequeado</p>
+        <h1>Que therian sos??</h1>
+        <p class="hero-copy">
+          Respondé este test y descubrí tu espíritu animal 
+        </p>
+
+        <div class="hero-actions">
+          <button id="start-btn" class="primary-btn" type="button">
+            Hacer el test ya
+          </button>
+          <span class="hero-note">Apto para todo publico</span>
+        </div>
+      </section>
+
+      <section id="quiz-card" class="quiz-card hidden" aria-live="polite">
+        <div class="quiz-header">
+          <p id="question-counter" class="question-counter"></p>
+          <div class="progress-track" aria-hidden="true">
+            <div id="progress-bar" class="progress-bar"></div>
+          </div>
+        </div>
+
+        <h2 id="question-text" class="question-text"></h2>
+        <div id="answers" class="answers"></div>
+      </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
