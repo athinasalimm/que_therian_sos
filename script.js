@@ -246,7 +246,7 @@ const questions = [
       },
       {
         text: "Ninguna, yo no vine a opinar de la dinamica social.",
-        scores: { serpiente: 2, cocodrilo: 1 },
+        scores: { serpiente: 2, muchos: 1 },
       },
       {
         text: "Catriel y Paco.",
@@ -300,7 +300,7 @@ const questions = [
       },
       {
         text: "Cambio de personalidad segun el soundtrack del dia.",
-        scores: { zorro: 2, aguila: 1 },
+        scores: { muchos: 6, aguila: 0 },
       },
     ],
   },
@@ -309,7 +309,7 @@ const questions = [
     answers: [
       {
         text: "Porque me encanta la idea de que un test defina mi espiritu animal.",
-        scores: { zorro: 2, aguila: 1 },
+        scores: { muchos: 2, aguila: 1 },
       },
       {
         text: "Porque me gusta descubrir cosas nuevas sobre mi misma.",
